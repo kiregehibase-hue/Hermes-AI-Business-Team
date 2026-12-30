@@ -1,0 +1,43 @@
+{
+  "weights": {
+    "demand": 0.35,
+    "competition": 0.25,
+    "monetization": 0.25,
+    "trend_velocity": 0.15
+  },
+  "viability_threshold": 0.6,
+  "max_ideas": 20,
+  "max_per_category": 3,
+  "categories": {
+    "gaming": [
+      "minecraft",
+      "roblox",
+      "fortnite",
+      "gaming",
+      "playstation",
+      "xbox",
+      "gameplay"
+    ],
+    "cooking": [
+      "recipe",
+      "cooking",
+      "baking",
+      "food",
+      "meal prep",
+      "kitchen"
+    ],
+    "gaming reviews": [
+      "game review",
+      "gaming review",
+      "walkthrough",
+      "game guide"
+    ],
+    "personal projects": [
+      "diy",
+      "crafts",
+      "home improvement",
+      "woodworking",
+      "handmade"
+    ]
+  }
+}
